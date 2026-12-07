@@ -4,7 +4,7 @@ Public download repository for the Qalam Microsoft Word add-in.
 
 ## Latest release
 
-[Qalam for Word Native Preview 1.0.75.0](https://github.com/kuyeee/Qalam-Releases/releases/tag/word-native-preview-v1.0.75.0)
+[Qalam for Word 1.0.75.0](https://github.com/kuyeee/Qalam-Releases/releases/tag/word-native-preview-v1.0.75.0)
 
 This release adds the deep research check, fixes romanized Arabic terms in parentheses in one step, and checks for updates each time Word starts.
 
